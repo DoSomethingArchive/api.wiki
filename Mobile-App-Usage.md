@@ -123,6 +123,7 @@ POST https://api.dosomething.org/v1/kudos
 ```
 
 **Kudos mappings:**
+
 name | term id | asset
 -----|---------|------
 crown   | 1271 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Crown.png
