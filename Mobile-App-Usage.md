@@ -36,7 +36,7 @@ POST https://api.dosomething.org/v1/logout
 ```
 
 #### Get Profile Info
-This will include both identifying user information (like name, email, etc) and the user's campaign activity (signups and reportbacks).
+This will include both identifying user information (like name, email, profile photo, etc) and the user's campaign activity (signups and reportbacks).
 
 https://github.com/DoSomething/northstar/wiki/Spec#retrieving-a-user
 ```
@@ -80,6 +80,7 @@ GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300
 - `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups bro, fem, artsy and social (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
 
 #### What Does the Campaign Response Map to in the App?
+_Coming soon_
 
 #### Submit Signup Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
@@ -98,9 +99,10 @@ POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 ```
 
 #### Get Reportback Photos for a Single Campaign
+_Coming soon_
 
 #### Get Reportback Photos for Multiple Campaigns
-
+_Coming soon_
 
 
 ## Groups
@@ -113,6 +115,26 @@ POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 ## Kudos
 
 #### Submit a Kudos
+https://github.com/DoSomething/northstar/wiki/Spec#submit-kudos
+```
+POST https://northstar.dosomething.org/v1/kudos
+
+POST https://api.dosomething.org/v1/kudos
+```
+
+**Kudos mappings:**
+name | term id | asset
+-----|---------|------
+crown   | 1271 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Crown.png
+diamond | 1272 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Diamond.png
+fire    | 1273 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Fire.png
+heart   | 1274 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Heart.png
+kudos   | 1275 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Kudos.png
+pizza   | 1276 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Pizza.png
+planet  | 1277 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Planet.png
+poo     | 1278 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Poo.png
+skull   | 1279 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Skull.png
+trophy  | 1280 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Trophy.png
 
 #### Remove a Kudos
 TBD
@@ -121,5 +143,7 @@ TBD
 ## Invites
 
 #### Submit a Campaign Signup with Invite Codes
+_Coming soon_
 
 #### Get My Invite Code to Share
+_Coming soon_
