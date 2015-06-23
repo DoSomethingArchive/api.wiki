@@ -79,6 +79,24 @@ GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300
 - `mobile_app`: indicates that it should return campaigns that are marked to be available for the mobile app
 - `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups bro, fem, artsy and social (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
 
+**Production IDs:**
+
+name | id
+-----|---
+bro    | 1300
+fem    | 1301
+artsy  | 1302
+social | 1303
+
+**Staging IDs:**
+
+name | id
+-----|---
+bro    | 667
+fem    | 668
+artsy  | 669
+social | 670
+
 #### What Does the Campaign Response Map to in the App?
 _Coming soon_
 
