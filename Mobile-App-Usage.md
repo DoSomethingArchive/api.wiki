@@ -3,14 +3,12 @@ This page will contain notes specific for use by the Let's Do This mobile apps.
 - https://github.com/DoSomething/LetsDoThis-iOS
 
 #### Production URLs
-Northstar: https://northstar.dosomething.org/v1/
-
-Drupal: https://www.dosomething.org/api/v1/
+- Northstar: https://northstar.dosomething.org/v1/
+- Drupal: https://www.dosomething.org/api/v1/
 
 #### Staging URLs
-Northstar: http://northstar-qa.dosomething.org/v1/
-
-Drupal: http://staging.beta.dosomething.org/api/v1/
+- Northstar: http://northstar-qa.dosomething.org/v1/
+- Drupal: http://staging.beta.dosomething.org/api/v1/
 
 ---
 
@@ -38,6 +36,8 @@ POST https://api.dosomething.org/v1/logout
 ```
 
 #### Get Profile Info
+This will include both identifying user information (like name, email, etc) and the user's campaign activity (signups and reportbacks).
+
 https://github.com/DoSomething/northstar/wiki/Spec#retrieving-a-user
 ```
 GET https://northstar.dosomething.org/v1/users/_id/:_id
@@ -70,10 +70,32 @@ POST https://api.dosomething.org/v1/users/:_id/avatar
 ## Campaigns
 
 #### Query for Campaigns
+https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaigns
+```
+GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300,1301,1302,1303
+```
+
+**Additional Notes:**
+- `mobile_app`: indicates that it should return campaigns that are marked to be available for the mobile app
+- `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups bro, fem, artsy and social (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
+
+#### What Does the Campaign Response Map to in the App?
 
 #### Submit Signup Campaigns
+https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
+```
+POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/signup
+
+POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/signup
+```
 
 #### Submit Reportback Campaigns
+https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-report-back
+```
+POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/reportback
+
+POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
+```
 
 #### Get Reportback Photos for a Single Campaign
 
