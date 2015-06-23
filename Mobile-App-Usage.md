@@ -155,11 +155,12 @@ diamond | 1272 | https://github.com/DoSomething/product/blob/master/LetsDoThis/A
 fire    | 1273 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Fire.png
 heart   | 1274 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Heart.png
 kudos   | 1275 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Kudos.png
-pizza   | 1276 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Pizza.png
-planet  | 1277 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Planet.png
-poo     | 1278 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Poo.png
-skull   | 1279 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Skull.png
-trophy  | 1280 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Trophy.png
+lightbulb | 1276 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Lightbulb.png
+pizza   | 1277 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Pizza.png
+planet  | 1278 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Planet.png
+poo     | 1279 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Poo.png
+skull   | 1280 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Skull.png
+trophy  | 1281 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Trophy.png
 
 **Kudos mappings (Staging):**
 
@@ -170,11 +171,12 @@ diamond | 639
 fire    | 640
 heart   | 641
 kudos   | 642
-pizza   | 643
-planet  | 644
-poo     | 645
-skull   | 646
-trophy  | 647
+lightbulb | 643
+pizza   | 644
+planet  | 645
+poo     | 646
+skull   | 647
+trophy  | 648
 
 #### Remove a Kudos
 TBD
