@@ -205,8 +205,36 @@ TBD
 
 ## Invites
 
-#### Submit a Campaign Signup with Invite Codes
-_Coming soon_
-
 #### Get My Invite Code to Share
-_Coming soon_
+
+1) Retrieve your `signup_id` or `signup_source` for a campaign you've signed up for
+
+- `GET api.dosomething.org/v1/users/:term/:identifier` - This will give all user info. You'll need to drill into the `campaigns` property and go through the array of objects to find the specific campaign you're looking for.
+  - or `GET api.dosomething.org/v1/users/:term/:identifier/campaigns` - This is a helper to just return the `campaigns` property and leave out the rest of the user's data.
+  - or `GET api.dosomething.org/v1/users/campaigns/:campaign_id` - Or if you know the campaign id already, you can just use this to get the user's activity data on the campaign.
+- If the user has a `signup_source` set, use that as your (what we'll call) `invite_id`. If not, then use the `signup_id`.
+
+2) Convert that `invite_id` to a hashed string to share
+
+- Encode the `invite_id` using the hashery library. This should result in a 3-word string for sharing.
+
+**Additional Notes:**
+- Hashery library is available for [Android](https://github.com/DoSomething/hashery.android) and [iOS](https://github.com/DoSomething/hashery.objc)
+- The doc of words to use with the hashery library is here: https://docs.google.com/spreadsheets/d/1h6WwkmgdpDg7Cq-BAmzubJfvks-2bAomZpl0VKWxwb4/edit#gid=0
+
+#### Submit a Campaign Signup with Invite Codes
+A user will be using a 3-word invite code to sign up for a campaign. 
+
+1) Decode that 3-word invite code to a number `invite_id` using the hashery library
+
+2) With the resulting `invite_id`, submit a campaign signup with that value in the `source` field
+
+- https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
+- `POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/signup`
+- And your request body should be the following where `:invite_id` is the decoded number from step 1
+```
+{
+  source: :invite_id
+}
+```
+
