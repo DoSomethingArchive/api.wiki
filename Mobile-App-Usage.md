@@ -115,10 +115,16 @@ or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 ```
 
 #### Get Reportback Photos for a Single Campaign
-_Coming soon_
+https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-collection-of-reportback-items
+```
+GET https://www.dosomething.org/api/v1/reportback-items.json?campaigns=:campaign_id
+```
 
 #### Get Reportback Photos for Multiple Campaigns
-_Coming soon_
+https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-collection-of-reportback-items
+```
+GET https://www.dosomething.org/api/v1/reportback-items.json?campaigns=:campaign_id_0,:campaign_id_1,:campaign_id_N
+```
 
 
 ## Groups
@@ -136,6 +142,21 @@ or GET https://api.dosomething.org/v1/signup-group/:group_id
 
 #### Get Reportback Photos for People in My Group
 
+1) Get the user campaign info to find the user's group id. There's a couple endpoints you can hit to retrieve this:
+
+- `GET api.dosomething.org/v1/users/:term/:identifier` - it'll give all user information
+- `GET api.dosomething.org/v1/users/:term/:identifier/campaigns` - just returns the user's campaign info from their profile
+- `GET api.dosomething.org/v1/users/campaigns/:campaign_id` - if you know the specific campaign you need to work with, here's another way of getting it
+
+  Each returned campaign object will come with a signup_id and possibly a signup_source. If the signup_source is non-null and is a number, then that's the group id. Otherwise, the signup_id is the group id.
+
+2) With the group id retrieved from the previous step, find out who else is in the group.
+
+- `GET api.dosomething.org/v1/signup-group/:group_id` - This returns an object containing an array of users. Each user will have campaigns info. From this you can find the relevant campaign and the reportback_id, if any.
+
+3) For each reportback_id, get the reportback info.
+
+- `GET www.dosomething.org/api/v1/reportbacks/:reportback_id.json`
 
 ## Kudos
 
