@@ -104,7 +104,21 @@ artsy  | 669
 social | 670
 
 #### What Does the Campaign Response Map to in the App?
-_Coming soon_
+
+###### [Main feed](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
+- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
+- `data[:index].tagline`: Subtitle copy under the main title _(ex: Run a musical walk out to defend...)_
+
+###### [Main feed open](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed%20Open*.png)
+- `data[:index].facts.problem`: Problem statement _(ex: Music programs are constantly in danger...)_
+- `data[:index].timing.high_season.end`: Campaign end date. Should help with determining when to say a campaign will expire. _(ex: Expires in 5 days)_
+
+###### [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail*.png)
+- `data[:index].solutions.copy.raw`: Solution statement 1 _(ex: Showing your school board that...)_
+- `data[:index].solutions.support_copy.raw`: Solution statement 2 _(ex: Fight for music by taking up...)_
+
+###### [Upload Reportback](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Reportback/Upload%20Reportback*.png)
+- `data[:index].reportback_info.noun` and `data[:index].reportback_info.verb`: Used to describe what action the user has taken. "Number of :noun :verb" _(ex: Number of protesters attended.)_
 
 #### Submit Signup Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
