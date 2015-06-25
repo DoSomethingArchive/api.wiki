@@ -244,3 +244,7 @@ A user will be using a 3-word invite code to sign up for a campaign.
 }
 ```
 
+
+## Secret Values
+
+Values for API keys and Facebook App secrets are documented in this private repo: https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let's-Do-This
