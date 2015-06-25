@@ -69,7 +69,13 @@ or POST https://api.dosomething.org/v1/users/:_id/avatar
 
 ## Campaigns
 
-#### Query for Campaigns
+#### Query for a Single Campaign
+https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaigns
+```
+GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&ids=:campaign_id
+```
+
+#### Query for Campaigns by Interest Group
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaigns
 ```
 GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300,1301,1302,1303
