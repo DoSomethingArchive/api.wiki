@@ -78,7 +78,7 @@ GET https://northstar.dosomething.org/v1/users/_id/:_id
 
 2) Retrieve reportback from the dosomething/Drupal API.
 
-- https://github.com/DoSomething/dosomething/wiki/API#reportbacks
+- https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-specific-reportback
 ```
 GET https://www.dosomething.org/api/v1/reportbacks/:reportback_id.json
 ```
