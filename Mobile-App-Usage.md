@@ -67,6 +67,22 @@ POST https://northstar.dosomething.org/v1/users/:_id/avatar
 or POST https://api.dosomething.org/v1/users/:_id/avatar
 ```
 
+#### Get User Report Back Info
+1) Retrieve user information from Northstar. The response object will provide a `reportback_id` that references the user's report back content for a given campaign.
+
+- https://github.com/DoSomething/northstar/wiki/Spec#retrieving-a-users-campaigns
+- See [Get Profile Info](#get-profile-info) above for more options
+```
+GET https://northstar.dosomething.org/v1/users/_id/:_id
+```
+
+2) Retrieve reportback from the dosomething/Drupal API.
+
+- https://github.com/DoSomething/dosomething/wiki/API#reportbacks
+```
+GET https://www.dosomething.org/api/v1/reportbacks/:reportback_id.json
+```
+
 ## Campaigns
 
 #### Query for a Single Campaign
