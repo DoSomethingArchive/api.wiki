@@ -101,7 +101,7 @@ GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300
 - `mobile_app`: indicates that it should return campaigns that are marked to be available for the mobile app
 - `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups bro, fem, artsy and social (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
 
-**Production (and Staging) IDs:**
+**Production IDs:**
 
 name | id
 -----|---
@@ -109,6 +109,15 @@ bro    | 1300
 fem    | 1301
 artsy  | 1302
 social | 1303
+
+**Staging IDs:**
+
+name | id
+-----|---
+bro    | 667
+fem    | 668
+artsy  | 669
+social | 670
 
 #### What Does the Campaign Response Map to in the App?
 
@@ -194,7 +203,7 @@ POST https://northstar.dosomething.org/v1/kudos
 or POST https://api.dosomething.org/v1/kudos
 ```
 
-**Kudos mappings (Production and Staging):**
+**Kudos mappings (Production):**
 
 name | term id | asset
 -----|---------|------
@@ -209,6 +218,22 @@ planet  | 1278 | https://github.com/DoSomething/product/blob/master/LetsDoThis/A
 poo     | 1279 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Poo.png
 skull   | 1280 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Skull.png
 trophy  | 1281 | https://github.com/DoSomething/product/blob/master/LetsDoThis/Assets/Kudos/Trophy.png
+
+**Kudos mappings (Staging):**
+
+name | term id
+-----|--------
+crown   | 638
+diamond | 639
+fire    | 640
+heart   | 641
+kudos   | 642
+lightbulb | 643
+pizza   | 644
+planet  | 645
+poo     | 646
+skull   | 647
+trophy  | 648
 
 #### Remove a Kudos
 TBD
