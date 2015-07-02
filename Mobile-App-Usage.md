@@ -275,6 +275,21 @@ A user will be using a 3-word invite code to sign up for a campaign.
 ```
 
 
+## Push Notifications
+
+For push notifications, we'll be using [Parse](https://parse.com/).
+
+#### Register for Push Notifications
+
+1. Initialize Parse on the app
+2. Get the Parse installation ID
+3. Submit the Parse installation ID to the [PUT /users/:user_id](https://github.com/DoSomething/northstar/wiki/Spec#updating-a-user) endpoint, including the installation ID in the request body under `parse_installation_ids`.
+
+#### Receiving Push Notifications
+
+_One moment please..._
+
+
 ## Secret Values
 
 Values for API keys and Facebook App secrets are documented in this private repo: https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let's-Do-This
