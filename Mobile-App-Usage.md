@@ -174,7 +174,7 @@ or GET https://api.dosomething.org/v1/signup-group/:group_id
 
 **How do I know my group id?**
 - Query your user profile for the campaign you have signed up for
-- For that campaign, if you have a `signup_source`, that's your group id. If not, then you use your `signup_id`
+- For that campaign, the `signup_group` is your group id
 
 #### Get Reportback Photos for People in My Group
 
@@ -184,7 +184,7 @@ or GET https://api.dosomething.org/v1/signup-group/:group_id
 - `GET api.dosomething.org/v1/users/:term/:identifier/campaigns` - just returns the user's campaign info from their profile
 - `GET api.dosomething.org/v1/users/campaigns/:campaign_id` - if you know the specific campaign you need to work with, here's another way of getting it
 
-  Each returned campaign object will come with a signup_id and possibly a signup_source. If the signup_source is non-null and is a number, then that's the group id. Otherwise, the signup_id is the group id.
+  Each returned campaign object will come with a signup_group which is the group id.
 
 2) With the group id retrieved from the previous step, find out who else is in the group.
 
@@ -243,12 +243,12 @@ TBD
 
 #### Get My Invite Code to Share
 
-1) Retrieve your `signup_id` or `signup_source` for a campaign you've signed up for
+1) Retrieve your `signup_group` for a campaign you've signed up for
 
 - `GET api.dosomething.org/v1/users/:term/:identifier` - This will give all user info. You'll need to drill into the `campaigns` property and go through the array of objects to find the specific campaign you're looking for.
   - or `GET api.dosomething.org/v1/users/:term/:identifier/campaigns` - This is a helper to just return the `campaigns` property and leave out the rest of the user's data.
   - or `GET api.dosomething.org/v1/users/campaigns/:campaign_id` - Or if you know the campaign id already, you can just use this to get the user's activity data on the campaign.
-- If the user has a `signup_source` set, use that as your (what we'll call) `invite_id`. If not, then use the `signup_id`.
+- Get the `signup_group` and use that as your (what we'll call) `invite_id`.
 
 2) Convert that `invite_id` to a hashed string to share
 
@@ -270,7 +270,7 @@ A user will be using a 3-word invite code to sign up for a campaign.
 - And your request body should be the following where `:invite_id` is the decoded number from step 1
 ```
 {
-  source: :invite_id
+  group: :invite_id
 }
 ```
 
