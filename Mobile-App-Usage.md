@@ -151,17 +151,34 @@ or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 ```
 
 #### Get Reportback Photos for a Single Campaign
+Use this to get photos to display in the [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png) screen.
+
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-collection-of-reportback-items
 ```
 GET https://www.dosomething.org/api/v1/reportback-items.json?campaigns=:campaign_id
 ```
 
+##### 3.0.1
+
+Photos should display in order from promoted then to approved
+
+1. Get photos that are promoted - `/reportback-items.json?campaigns=:campaign_id&status=promoted&count=20`
+2. You'll know promoted photos are done when the response returns an error object
+3. Get photos that are approved - `/reportback-items.json?campaigns=:campaign_id&status=approved&count=20`
+
+##### 3.0.6
+
+Photos should infinite scroll. Android accomplishes this by querying for photos 20 at a time and when the scroll nears the end of the list of photos, it'll query for 20 more.
+
 #### Get Reportback Photos for Multiple Campaigns
+Use this to get photos to display in the Main Feed.
+
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-collection-of-reportback-items
 ```
 GET https://www.dosomething.org/api/v1/reportback-items.json?campaigns=:campaign_id_0,:campaign_id_1,:campaign_id_N
 ```
 
+*2.0.8* and *2.0.9* cover the promoted-to-approved order and the infinite scroll requirements for this screen. Use a similar strategy as the above *Getting Reportback Photos for a Single Campaign* section.
 
 ## Groups
 
