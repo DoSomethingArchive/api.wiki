@@ -122,19 +122,27 @@ social | 670
 #### What Does the Campaign Response Map to in the App?
 
 ###### [Main feed](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
+- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
 - `data[:index].title`: Main title for campaign _(ex: Music March Out)_
-- `data[:index].tagline`: Subtitle copy under the main title _(ex: Run a musical walk out to defend...)_
 
-###### [Main feed open](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed%20Open*.png)
+###### [Main feed open](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed%20Open.png)
+- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
+- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
 - `data[:index].facts.problem`: Problem statement _(ex: Music programs are constantly in danger...)_
-- `data[:index].timing.high_season.end`: Campaign end date. Should help with determining when to say a campaign will expire. _(ex: Expires in 5 days)_
+- `data[:index].mobile_app.dates.end`: Campaign end date. Should help with determining when to say a campaign will expire. _(ex: Expires in 5 days)_
 
-###### [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail*.png)
+###### [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png)
+- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
+- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
+- `data[:index].tagline`: Call to action tagline _(ex: Run a musical walk out...)_
 - `data[:index].solutions.copy.raw`: Solution statement 1 _(ex: Showing your school board that...)_
 - `data[:index].solutions.support_copy.raw`: Solution statement 2 _(ex: Fight for music by taking up...)_
+- "When you're done, submit your photo...": This copy is static and used for every campaign. Not taken from web anywhere.
 
 ###### [Upload Reportback](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Reportback/Upload%20Reportback*.png)
-- `data[:index].reportback_info.noun` and `data[:index].reportback_info.verb`: Used to describe what action the user has taken. "Number of :noun :verb" _(ex: Number of protesters attended.)_
+- `data[:index].reportback_info.noun`: reportback noun
+- `data[:index].reportback_info.verb`: reportback verb
+- The two above combine to describe what action the user has taken. "Number of :noun :verb" _(ex: Number of protesters attended.)_
 
 #### Submit Signup Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
