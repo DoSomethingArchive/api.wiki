@@ -128,7 +128,7 @@ social | 670
 ###### [Main feed open](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed%20Open.png)
 - `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
 - `data[:index].title`: Main title for campaign _(ex: Music March Out)_
-- `data[:index].facts.problem`: Problem statement _(ex: Music programs are constantly in danger...)_
+- `data[:index].tagline`: Call to action tagline _(ex: Run a musical walk out...)_
 - `data[:index].mobile_app.dates.end`: Campaign end date. Should help with determining when to say a campaign will expire. _(ex: Expires in 5 days)_
 
 ###### [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png)
