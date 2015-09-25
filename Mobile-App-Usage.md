@@ -10,6 +10,9 @@ This page will contain notes specific for use by the Let's Do This mobile apps.
 - Northstar: http://northstar-qa.dosomething.org/v1/
 - Drupal: http://staging.beta.dosomething.org/api/v1/
 
+#### Thor URLs
+- Northstar: https://api-thor.dosomething.org/v1
+- Drupal: https://thor.dosomething.org/api/v1
 ---
 
 ## User
