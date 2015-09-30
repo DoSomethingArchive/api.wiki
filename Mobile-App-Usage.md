@@ -25,6 +25,8 @@ POST https://northstar.dosomething.org/v1/users
 or POST https://api.dosomething.org/v1/users
 ```
 
+For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `letsdothis_android`.
+
 #### Login
 https://github.com/DoSomething/northstar/wiki/Spec#logging-in
 ```
@@ -155,12 +157,16 @@ POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/signup
 or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/signup
 ```
 
+For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `letsdothis_android`.
+
 #### Submit Reportback Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-report-back
 ```
 POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
 ```
+
+For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `letsdothis_android`.
 
 #### Get Reportback Photos for a Single Campaign
 Use this to get photos to display in the [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png) screen.
