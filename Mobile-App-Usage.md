@@ -100,12 +100,12 @@ GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&ids=:campaign
 #### Query for Campaigns by Interest Group
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaigns
 ```
-GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&term_ids=1300,1301,1302,1303
+GET https://www.dosomething.org/api/v1/campaigns.json?term_ids=1300,1301,1302,1303&mobile_app_date=yyyy-MM-dd
 ```
 
 **Additional Notes:**
-- `mobile_app`: indicates that it should return campaigns that are marked to be available for the mobile app
-- `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups hot, music, crafts and sports (not final copy). On the backend, these respectively map to the bro, fem, artsy and social tags. These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
+- `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups hot, music, crafts and sports (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
+- `mobile_app_date`: Using this param will have the API return campaigns that are valid on the mobile app for that date. It's based off the mobile app start and end dates set on campaigns. In practice, you should just be using the current date as its value. It should be in the `yyyy-MM-dd` format.
 
 **Production IDs:**
 
@@ -125,6 +125,20 @@ music  | 668
 crafts | 669
 sports | 670
 
+##### Getting Interest Group Display Names
+
+https://github.com/DoSomething/phoenix/wiki/API#retrieve-individual-term
+
+Display names for the interest groups can be retrieved from Phoenix. The term ids to use are in the above [section](#query-for-campaigns-by-interest-group). The `name` property in the response is what you'll display as the interest group's title.
+
+```
+GET https://www.dosomething.org/api/v1/taxonomy_term/:term_id.json
+```
+
+**Example:**
+```
+GET https://www.dosomething.org/api/v1/taxonomy_term/1300.json
+```
 #### What Does the Campaign Response Map to in the App?
 
 ###### [Main feed](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
