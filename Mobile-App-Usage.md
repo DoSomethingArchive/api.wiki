@@ -342,7 +342,7 @@ _One moment please..._
 
 #### Tracking ID
 
-See the wiki under the [Secret Values](#secret-values) section.
+See [here](https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let's-Do-This#google-analytics).
 
 #### Screen Names
 
