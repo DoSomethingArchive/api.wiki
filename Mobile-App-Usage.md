@@ -338,6 +338,19 @@ For push notifications, we'll be using [Parse](https://parse.com/).
 
 _One moment please..._
 
+## Google Analytics
+
+#### Tracking ID
+
+See the wiki under the [Secret Values](#secret-values) section.
+
+#### Screen Names
+
+TBD
+
+#### Events
+
+Categories.Actions.Labels TBD
 
 ## Secret Values
 
