@@ -346,7 +346,27 @@ See [here](https://github.com/DoSomething/ServerConfig/wiki/3.0-Mobile-app:-Let'
 
 #### Screen Names
 
-TBD
+For tracking screen views, use the names below.
+
+##### Main Feed - by Interest Group
+
+- `taxonomy-term/:id` [\[ref\]](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
+
+##### Campaign detail - by different states
+
+- `campaign/:id/completed` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Post-Reportback.png)]: View for a campaign the user has already submitted a reportback for
+- `campaign/:id/proveit` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png)]: View for a campaign the user has signed up for, but not reported back on
+- `campaign/:id/pitch` [\[ref\]](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Presignup.png): View for a campaign the user has NOT yet signed up for
+- `campaign/:id/reportbackform` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Reportback/Upload%20Reportback*.png)]: View for a campaign's reportback form screen in the reportback process
+
+##### Reportback
+
+- `reportback-item/:id` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Solo%20Reportback.png)]
+
+##### Hub
+
+- `user-profile/self` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Hub*.png)]: User is viewing their own Hub screen
+- `user-profile/:id` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Public%20Hub*.png)]: User is viewing the Hub of a different user
 
 #### Events
 
