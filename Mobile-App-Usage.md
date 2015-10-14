@@ -378,7 +378,30 @@ For tracking screen views, use the names below.
 
 #### Events
 
-Categories.Actions.Labels TBD
+Events listed below will be formatted as `Category.Action.Label`. `Label` is optional so will sometimes be left blank.
+
+##### Account Actions
+
+- `account.forgot password` - clicks on forgot password
+- `account.tap avatar button` - user clicks on the avatar button on the register screen
+- `account.provide mobile number` - user provides mobile # on the register screen
+
+##### Campaign Actions
+
+- `campaign.submit signup.:campaign_id` - submits campaign sign up for campaign `:campaign_id`
+- `campaign.submit reportback.:campaign_id` - submits campaign reportback for campaign `:campaign_id`
+
+##### User Behavior
+
+- `behavior.load more photos` - user loads more photos than the preset
+- `behavior.expand campaign cell` - user expands campaign cell
+- `behavior.collapse campaign cell` - user collapses campaign cell
+- `behavior.share photo` - user shares photo
+- `behavior.log out` - user logs out
+- `behavior.tap on feedback form` - taps on feedback form
+- `behavior.tap on privacy policy` - taps on privacy policy
+- `behavior.tap on review app button` - taps on review app in app store button 
+- `behavior.tap on notif switch` - taps on notifications switch in Settings
 
 ## Secret Values
 
