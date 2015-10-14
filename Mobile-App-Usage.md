@@ -368,6 +368,14 @@ For tracking screen views, use the names below.
 - `user-profile/self` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Hub*.png)]: User is viewing their own Hub screen
 - `user-profile/:id` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Hub/Public%20Hub*.png)]: User is viewing the Hub of a different user
 
+##### Onboarding / Login
+
+- `onboarding-first` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Actions*.png)]
+- `onboarding-second` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Invites*.png)]
+- `user-connect` [[ref]()]
+- `user-login` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/DS%20Sign%20In*.png)]
+- `user-register` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Account%20Creation*.png)]
+
 #### Events
 
 Categories.Actions.Labels TBD
