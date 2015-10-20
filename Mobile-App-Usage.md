@@ -377,6 +377,9 @@ For tracking screen views, use the names below.
 - `user-login` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/DS%20Sign%20In*.png)]
 - `user-register` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Onboarding/Account%20Creation*.png)]
 
+##### Error
+- `epic-fail` [[ref](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/No%20Connection.png)]
+
 #### Events
 
 Events listed below will be formatted as `Category.Action.Label`. `Label` is optional so will sometimes be left blank.
