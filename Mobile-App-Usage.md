@@ -397,7 +397,7 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 
 ##### User Behavior
 
-- `behavior.load more photos` - user loads more photos than the preset
+- `behavior.load more photos` - user loads more photos than the preset (not implemented in iOS)
 - `behavior.expand campaign cell` - user expands campaign cell
 - `behavior.collapse campaign cell` - user collapses campaign cell
 - `behavior.share photo` - user shares photo
