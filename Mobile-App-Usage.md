@@ -398,8 +398,8 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 ##### User Behavior
 
 - `behavior.load more photos` - user loads more photos than the preset (not implemented in iOS)
-- `behavior.expand campaign cell` - user expands campaign cell
-- `behavior.collapse campaign cell` - user collapses campaign cell (note that we're only tracking when the user deliberately taps on a campaign cell to collapse it, **not** when a user opens cell A, scrolls down, and opens cell B, *automatically* collapsing cell A.)
+- `behavior.expand campaign cell:campaign_id` - user expands campaign cell
+- `behavior.collapse campaign cell:campaign_id` - user collapses campaign cell (note that we're only tracking when the user deliberately taps on a campaign cell to collapse it, **not** when a user opens cell A, scrolls down, and opens cell B, *automatically* collapsing cell A.)
 - `behavior.share photo` - user shares photo
 - `behavior.log out` - user logs out
 - `behavior.tap on feedback form` - taps on feedback form
