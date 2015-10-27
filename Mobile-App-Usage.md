@@ -403,6 +403,7 @@ Events listed below will be formatted as `Category.Action.Label`. `Label` is opt
 - `behavior.share photo` - user shares photo
 - `behavior.log out` - user logs out
 - `behavior.tap on feedback form` - taps on feedback form
+- `behavior.tap on ideas form` - taps on the UGC ideas form
 - `behavior.tap on privacy policy` - taps on privacy policy
 - `behavior.tap on review app button` - taps on review app in app store button 
 - `behavior.tap on notif switch` - taps on notifications switch in Settings
