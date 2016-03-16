@@ -97,39 +97,17 @@ https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaign
 GET https://www.dosomething.org/api/v1/campaigns.json?mobile_app=1&ids=:campaign_id
 ```
 
-#### Query for Campaigns by Interest Group
+#### Query for Campaigns by Taxonomy Term
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-all-active-campaigns
 ```
-GET https://www.dosomething.org/api/v1/campaigns.json?term_ids=1300,1301,1302,1303&mobile_app_date=yyyy-MM-dd
+GET https://www.dosomething.org/api/v1/campaigns.json?term_ids=1300
 ```
 
-**Additional Notes:**
-- `term_ids`: The ids `1300`, `1301`, `1302` and `1303` map to the groups hot, music, crafts and sports (not final copy). These groups will remain the same from month to month. The responsibility is on the content-side to update the campaigns each month.
-- `mobile_app_date`: Using this param will have the API return campaigns that are valid on the mobile app for that date. It's based off the mobile app start and end dates set on campaigns. In practice, you should just be using the current date as its value. It should be in the `yyyy-MM-dd` format.
-
-**Production IDs:**
-
-name | id
------|---
-hot    | 1300
-music  | 1301
-crafts | 1302
-sports | 1303
-
-**Staging IDs:**
-
-name | id
------|---
-hot    | 667
-music  | 668
-crafts | 669
-sports | 670
-
-##### Getting Interest Group Display Names
+##### Getting Taxonomy Term Display Names
 
 https://github.com/DoSomething/phoenix/wiki/API#retrieve-individual-term
 
-Display names for the interest groups can be retrieved from Phoenix. The term ids to use are in the above [section](#query-for-campaigns-by-interest-group). The `name` property in the response is what you'll display as the interest group's title.
+Display names for taxonomy terms can be retrieved from Phoenix. The `name` property in the response is what you'll display as the term's title.
 
 ```
 GET https://www.dosomething.org/api/v1/taxonomy_term/:term_id.json
@@ -141,17 +119,6 @@ GET https://www.dosomething.org/api/v1/taxonomy_term/1300.json
 ```
 #### What Does the Campaign Response Map to in the App?
 
-###### [Main feed](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed.png)
-- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
-- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
-
-###### [Main feed open](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Main%20Feed%20Open.png)
-- `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
-- `data[:index].title`: Main title for campaign _(ex: Music March Out)_
-- `data[:index].tagline`: Call to action tagline _(ex: Run a musical walk out...)_
-- `data[:index].mobile_app.dates.end`: Campaign end date. Should help with determining when to say a campaign will expire. _(ex: Expires in 5 days)_
-
-###### [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png)
 - `data[:index].cover_image.default.sizes.landscape.uri`: Campaign image
 - `data[:index].title`: Main title for campaign _(ex: Music March Out)_
 - `data[:index].tagline`: Call to action tagline _(ex: Run a musical walk out...)_
@@ -167,8 +134,7 @@ GET https://www.dosomething.org/api/v1/taxonomy_term/1300.json
 #### Submit Signup Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-sign-up
 ```
-POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/signup
-or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/signup
+POST https://northstar.dosomething.org/v1/signups
 ```
 
 For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `letsdothis_android`.
@@ -176,15 +142,13 @@ For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `lets
 #### Submit Reportback Campaigns
 https://github.com/DoSomething/northstar/wiki/Spec#submitting-a-campaign-report-back
 ```
-POST https://northstar.dosomething.org/v1/user/campaigns/:campaign_id/reportback
-or POST https://api.dosomething.org/v1/user/campaigns/:campaign_id/reportback
+POST https://northstar.dosomething.org/v1/reportbacks
 ```
 
 For the `source` parameter, on iOS use `letsdothis_ios` and on Android use `letsdothis_android`.
 
 #### Get Reportback Photos for a Single Campaign
-Use this to get photos to display in the [Campaign Detail](https://github.com/DoSomething/product/blob/master/LetsDoThis/Screens/Discovery/Campaign%20Detail.png) screen.
-
+Use this to get photos to display in the Campaign Detail
 https://github.com/DoSomething/dosomething/wiki/API#retrieve-a-collection-of-reportback-items
 ```
 GET https://www.dosomething.org/api/v1/reportback-items.json?campaigns=:campaign_id
