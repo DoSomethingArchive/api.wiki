@@ -5,7 +5,7 @@
 Missing properties:
 - Signup configuration (Signup Data Form)
 - Multiple partners/sponsors [#6396](https://github.com/DoSomething/phoenix/issues/6396)
-- Action guides (new endpoint? Can multiple campaigns use the same action guide?)
+- Action guide info
 
 **POST** `signups`
 
