@@ -19,7 +19,7 @@ Missing properties we collect on Signup Data Form:
 
 ## Non existing:
 
-**POST, PUT, DELETE** `reportback`
+**POST, PUT, DELETE** `reportback` (we have a `/campaigns/:nid/reportback` endpoint, but not a POST `reportbacks`)
 
 **POST, PUT, DELETE** `reportback-item`
 
