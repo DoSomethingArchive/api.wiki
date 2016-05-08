@@ -22,6 +22,7 @@ Missing properties we collect on Signup Data Form:
 **POST, PUT, DELETE** `reportback` (we have a `/campaigns/:nid/reportback` endpoint, but not a POST `reportbacks`)
 
 **POST** `signups` -- similar to the Reportbacks POST -- we have a `campaigns/:nid/signup` "targeted action" vs a RESTful `signups` endpoint) 
+    * **PUT** `signups` -- required when we need to associate a Signup with School or Signup (and potentially whatever a Signup Data Form may track, e.g. Competition opt-in)
 
 **POST, PUT, DELETE** `reportback-item`
 
