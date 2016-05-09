@@ -2,6 +2,9 @@
 
 **GET** `campaigns`
 
+Missing features: 
+- multi-lingual support: [currently hardcoded to `english`](https://github.com/DoSomething/phoenix/issues/6251#issuecomment-199268050)
+
 Missing properties:
 - Signup configuration (Signup Data Form)
 - Multiple partners/sponsors [#6396](https://github.com/DoSomething/phoenix/issues/6396)
@@ -13,8 +16,9 @@ Missing properties we collect on Signup Data Form:
 - School
 - Shipment (requires User address)
 
-**PUT** `users`
-- Address
+**POST, PUT** `users`
+- Address 
+- Language - refs [#6251](https://github.com/DoSomething/phoenix/issues/6251#issuecomment-194422333)
 - School
 
 ## Non existing:
