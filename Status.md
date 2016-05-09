@@ -7,7 +7,7 @@ Missing features:
 
 Missing properties:
 - Signup configuration (Signup Data Form)
-- Multiple partners/sponsors [#6396](https://github.com/DoSomething/phoenix/issues/6396)
+- Multiple partners/sponsors [phoenix#6396](https://github.com/DoSomething/phoenix/issues/6396)
 - Action guide info
 
 **POST** `signups`
@@ -18,7 +18,8 @@ Missing properties we collect on Signup Data Form:
 
 **POST, PUT** `users`
 - Address 
-- Language - refs [#6251](https://github.com/DoSomething/phoenix/issues/6251#issuecomment-194422333)
+- Language - refs [phoenix#6251](https://github.com/DoSomething/phoenix/issues/6251#issuecomment-194422333)
+- Mobile app platform + version number [northstar#352](https://github.com/DoSomething/northstar/issues/352)
 - School
 
 ## Non existing:
